@@ -1,4 +1,4 @@
-To enable a customized version of Atto in the assignment, you perhaps need to tweak your Moodle configuration as follows (this should be done in moodle core in future):
+To enable a customized version of Atto in the assignment, you need to tweak your Moodle configuration as follows (this should be done in moodle core in future):
 
 {{{--- a/lib/form/editor.php}}}
 
@@ -23,6 +23,6 @@ To enable a customized version of Atto in the assignment, you perhaps need to tw
 {{{         editors_head_setup();}}}
 
 
-Source : https://moodle.org/mod/forum/discuss.php?d=380163
+Source : [[https://moodle.org/mod/forum/discuss.php?d=380163|https://moodle.org/mod/forum/discuss.php?d=380163]]
 
 
